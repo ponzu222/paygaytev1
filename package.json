@@ -1,0 +1,28 @@
+{
+  "name": "paygate-sdk",
+  "version": "0.1.0",
+  "description": "Express middleware for HTTP 402 crypto micropayments. Gate any API route behind USDC on Base.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist", "src", "examples"],
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node examples/basic-server.ts",
+    "test": "jest --coverage",
+    "lint": "eslint src/**/*.ts"
+  },
+  "keywords": ["x402", "payments", "blockchain", "express", "usdc", "base", "middleware", "micropayments", "http402"],
+  "license": "MIT",
+  "peerDependencies": {
+    "express": "^4.18.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.0",
+    "ts-node": "^10.9.2",
+    "jest": "^29.7.0",
+    "@types/jest": "^29.5.0",
+    "ts-jest": "^29.1.0"
+  }
+}
